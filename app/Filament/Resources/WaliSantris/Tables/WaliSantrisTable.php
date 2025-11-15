@@ -82,8 +82,8 @@ class WaliSantrisTable
                                 ImageEntry::make('image')
                                     ->label('Profile')
                                     ->disk('public')
-                                    ->imageHeight(150)
-                                    ->imageWidth(150)
+                                    ->imageHeight(300)
+                                    ->imageWidth(300)
                                     ->alignCenter(),
 
                                 Grid::make(1)

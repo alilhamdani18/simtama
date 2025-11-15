@@ -79,12 +79,12 @@ class SantrisTable
                                     ->schema([
                                         ImageEntry::make('image')
                                             ->disk('public')
-                                            ->imageHeight(200)
-                                            ->imageWidth(200)
+                                            ->imageSize(300)
+
                                             ->alignCenter(),
 
                                         // Kolom Kanan: Semua Text Entry lainnya
-                                        Grid::make(1) 
+                                        Grid::make(1)
                                             ->schema([
                                                 TextEntry::make('name')
                                                     ->label('Nama Lengkap')

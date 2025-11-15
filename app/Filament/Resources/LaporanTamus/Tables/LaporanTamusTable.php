@@ -32,7 +32,7 @@ class LaporanTamusTable
                     ->badge()
                     ->color(fn($state) => match ($state) {
                         'Ayah' => 'success',
-                        'Ibu' => 'pink',
+                        'Ibu' => 'danger',
                         default => 'gray',
                     })
                     ->searchable(),
@@ -61,16 +61,14 @@ class LaporanTamusTable
                     ->sortable()
                     ->toggleable(isToggledHiddenByDefault: true),
             ])
-            ->filters([
-                //
-            ])
+            ->filters([])
             ->recordActions([
                 ViewAction::make()
                     ->modalHeading(fn($record) => "Detail: {$record->name}")
                     ->infolist([
                         Section::make('Informasi Personal')
                             ->schema([
-                                Grid::make(3)
+                                Grid::make(2)
                                     ->schema([
                                         Grid::make(1)
                                             ->schema([
@@ -78,11 +76,11 @@ class LaporanTamusTable
                                                 ImageEntry::make('image')
                                                     ->label('Dokumentasi')
                                                     ->disk('public')
-                                                    ->imageWidth(400)
-                                                    ->imageHeight(300)
+                                                    ->imageWidth(300)
+                                                    ->imageHeight(250)
                                                     ->alignCenter(),
                                             ])
-                                            ->columnSpan(2),
+                                            ->columnSpan(1),
 
                                         // Kolom Kanan: Semua Text Entry lainnya
                                         Grid::make(1)
@@ -95,7 +93,7 @@ class LaporanTamusTable
                                                     ->badge()
                                                     ->color(fn($state) => match ($state) {
                                                         'Ayah' => 'success',
-                                                        'Ibu' => 'pink',
+                                                        'Ibu' => 'danger',
                                                         default => 'gray',
                                                     }),
                                                 TextEntry::make('wali_santri.name')
